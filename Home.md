@@ -1,7 +1,7 @@
 Welcome to the qimengtheme wiki!
 
 # 帮助
-- [如何开启搜索](https://www.qimeng007.cn)
+- [如何开启搜索](https://github.com/aixw/qimengtheme/wiki/%E5%BC%80%E5%90%AF%E6%90%9C%E7%B4%A2)
 - 如何添加评论
 -- [valine](https://www.qimeng007.cn/valine-da-jian-ping-lun-guan-li-hou-tai/) 
 -- 引入 https://www.qimeng007.cn/wang-zhan-ping-lun-kuang-jia/
